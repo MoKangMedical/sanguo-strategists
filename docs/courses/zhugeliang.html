@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>诸葛亮 — 卧龙 · 三国谋略志</title>
+<meta name="description" content="深度解析千古第一丞相诸葛亮：隆中对的战略天才、六出祁山的悲壮坚守、鞠躬尽瘁的政治典范。八维课程涵盖小传、谋略思想、经典计策、政治哲学、命运转折、历史功过、趣事轶闻、现实启示。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#07070a;--bg2:#0a0a10;--card:#121218;--card2:#18181f;--card3:#1e1e27;--border:#22222d;--border2:#2e2e3a;--text:#f5f5f7;--text2:#a0a0ab;--text3:#656570;--red:#d4382b;--red-light:#f0523f;--gold:#c9a344;--green:#22c55e;--serif:'Noto Serif SC',serif;--sans:'Inter',-apple-system,sans-serif;--radius:14px;--radius-lg:20px}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.85;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:var(--gold);text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,7,10,.88);backdrop-filter:blur(24px);border-bottom:1px solid rgba(255,255,255,.06);height:60px;display:flex;align-items:center}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 28px;width:100%;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:8px;font-family:var(--serif);font-size:.95rem;font-weight:700;color:var(--red-light)}
+.nav-back{color:var(--text3);font-size:.85rem;transition:color .2s}
+.nav-back:hover{color:var(--text)}
+.course-hero{text-align:center;padding:120px 28px 48px;max-width:900px;margin:0 auto}
+.course-badge{display:inline-block;font-size:.7rem;font-weight:600;color:var(--green);background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.15);padding:6px 18px;border-radius:20px;margin-bottom:16px;letter-spacing:.08em}
+.course-hero h1{font-family:var(--serif);font-size:clamp(2.5rem,6vw,4rem);font-weight:900;line-height:1.2;margin-bottom:8px;color:var(--text)}
+.course-hero .subtitle{font-family:var(--serif);font-size:1.3rem;color:var(--green);margin-bottom:8px}
+.course-hero .era{font-size:.88rem;color:var(--text3)}
+.identity-card{max-width:700px;margin:0 auto 48px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden}
+.identity-card table{width:100%;border-collapse:collapse}
+.identity-card td,.identity-card th{padding:14px 20px;border-bottom:1px solid var(--border);font-size:.92rem}
+.identity-card th{color:var(--green);font-weight:600;width:80px;text-align:right;white-space:nowrap}
+.identity-card td{color:var(--text)}
+.identity-card tr:last-child td,.identity-card tr:last-child th{border-bottom:none}
+.course-body{max-width:780px;margin:0 auto;padding:0 28px 80px}
+.chapter{margin-bottom:36px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;transition:border-color .3s}
+.chapter:hover{border-color:rgba(34,197,94,.15)}
+.chapter-header{padding:18px 28px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:12px}
+.chapter-num{font-family:var(--serif);font-size:1.2rem;font-weight:900;color:var(--green);min-width:32px}
+.chapter h2{font-family:var(--serif);font-size:1.15rem;font-weight:700;color:var(--text);margin:0}
+.chapter-body{padding:20px 28px;font-size:.95rem;line-height:2;color:var(--text2)}
+.chapter-body p{margin-bottom:14px}
+.chapter-body p:last-child{margin-bottom:0}
+.chapter-body strong{color:var(--text);font-weight:600}
+.chapter-body em{color:var(--gold);font-style:normal}
+.timeline-list{list-style:none;padding:0}
+.timeline-list li{position:relative;padding-left:24px;margin-bottom:12px;color:var(--text2)}
+.timeline-list li::before{content:'';position:absolute;left:0;top:10px;width:8px;height:8px;background:var(--green);border-radius:50%}
+.timeline-list li:not(:last-child)::after{content:'';position:absolute;left:3px;top:18px;width:2px;height:calc(100% - 4px);background:var(--border)}
+.insight-box{background:var(--card2);border-left:3px solid var(--green);padding:16px 20px;border-radius:0 8px 8px 0;margin:16px 0;font-size:.9rem;color:var(--text2)}
+.quote-block{background:var(--card2);padding:20px 24px;border-radius:8px;margin:16px 0;font-family:var(--serif);font-size:1.05rem;color:var(--gold);text-align:center;border:1px solid var(--border)}
+.footer{text-align:center;padding:48px 28px;border-top:1px solid var(--border);color:var(--text3);font-size:.82rem}
+.footer a{color:var(--gold)}
+.share-section{text-align:center;padding:40px 28px;max-width:700px;margin:0 auto}
+.share-section h3{font-family:var(--serif);font-size:1.1rem;color:var(--text);margin-bottom:16px}
+.share-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.share-nav a{padding:8px 20px;border-radius:8px;font-size:.85rem;color:var(--text3);border:1px solid var(--border);transition:all .2s}
+.share-nav a:hover{border-color:var(--green);color:var(--text);background:var(--card2)}
+@media(max-width:640px){
+  .course-hero{padding:100px 16px 36px}
+  .course-hero h1{font-size:2rem}
+  .chapter-header{padding:14px 16px}
+  .chapter-body{padding:16px}
+  .identity-card td,.identity-card th{padding:10px 14px;font-size:.82rem}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-brand">
+      <svg width="20" height="20" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="12" stroke="#d4382b" stroke-width="1.5"/><path d="M8 12l4 6h8l-4-6z" stroke="#d4382b" stroke-width="1.5" fill="none"/><circle cx="14" cy="9" r="2" fill="#d4382b"/></svg>
+      三国谋略志
+    </a>
+    <a href="../index.html" class="nav-back">← 返回谋士名录</a>
+  </div>
+</nav>
+
+<section class="course-hero">
+  <div class="course-badge">蜀汉 · 核心谋主</div>
+  <h1>诸葛亮</h1>
+  <p class="subtitle">卧龙</p>
+  <p class="era">东汉末年至三国 · 蜀汉丞相（181—234）</p>
+</section>
+
+<div class="identity-card">
+  <table>
+    <tr><th>姓名</th><td>诸葛亮（字孔明）</td><th>称号</th><td>卧龙 · 千古第一丞相</td></tr>
+    <tr><th>阵营</th><td>蜀汉 · 刘备/刘禅</td><th>生卒</th><td>181年—234年（54岁）</td></tr>
+    <tr><th>地位</th><td colspan="3">蜀汉丞相、益州牧、武乡侯，谥号忠武侯</td></tr>
+  </table>
+</div>
+
+<div class="course-body">
+
+<div class="chapter">
+  <div class="chapter-header">
+    <span class="chapter-num">壹</span>
+    <h2>人物小传：从隆中卧龙到北伐悲歌</h2>
+  </div>
+  <div class="chapter-body">
+    <p>诸葛亮，字孔明，号卧龙，琅琊阳都（今山东临沂）人。他的一生，是中国历史上最璀璨的政治传奇之一，也是最具悲剧色彩的忠臣故事。</p>
+    <p>幼年丧父，随叔父诸葛玄辗转至荆州，隐居隆中。在草庐之中，他"躬耕陇亩"，却早已心怀天下——<strong>自比管仲、乐毅，时人莫之许也</strong>，只有徐庶等人真正了解他的才能。</p>
+    <p>207年，刘备三顾茅庐。27岁的诸葛亮以一篇<em>《隆中对》</em>，为漂泊半生的刘备画出了"三分天下"的战略蓝图。从此，他走出草庐，开启了二十七年鞠躬尽瘁的政治生涯。</p>
+    <p>赤壁联吴、夺取荆州、入主益州、白帝托孤、平定南中、六出祁山……诸葛亮的每一步都镌刻在三国历史的基石上。234年，在五丈原的秋风中，这位54岁的丞相燃尽了最后一丝生命。杜甫诗云：<em>"出师未捷身先死，长使英雄泪满襟。"</em></p>
+    <div class="insight-box">
+      <p><strong>🐉 卧龙之名：</strong>水镜先生司马徽曾说："卧龙凤雏，得一可安天下。"但实际上，诸葛亮获得这个称号是在他出山之前——一个从未上过战场的27岁青年，仅凭名声和人脉就能让刘备三顾，这本身就是一种超凡的个人品牌建设。</p>
+    </div>
+  </div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header">
+    <span class="chapter-num">贰</span>
+    <h2>谋略思想：体系化的战略思维</h2>
+  </div>
+  <div class="chapter-body">
+    <p>与郭嘉的"鬼才式直觉"不同，诸葛亮的谋略是<strong>高度体系化的系统工程</strong>。他的战略思维包含四个层级：</p>
+    <p><strong>第一层：全局战略规划。</strong>《隆中对》是诸葛亮战略思维的最佳范本——他指出"曹操不可与争锋""孙权可与为援而不可图"，锁定荆益二州为根据地，待天下有变则两路北伐。这套"先割据、后统一"的路线图，是三国时代最完整的战略规划，其逻辑严密程度远远超过了同时代的任何一份战略文书。</p>
+    <p><strong>第二层：制度建设能力。</strong>入蜀后，诸葛亮没有停留在军事层面，而是建立了完整的治理体系——《蜀科》法典、盐铁官营、都江堰岁修制度、屯田制……他清楚地知道，没有制度支撑的战略是空中楼阁。</p>
+    <p><strong>第三层：后勤管理。</strong>诸葛亮可能是有史以来最重视后勤的战略家。木牛流马、连弩改良、八阵图……这些发明背后是一套完整的军事工程学思维。他的核心洞察是：<strong>战争不是斗将，而是斗国力、斗系统。</strong></p>
+    <p><strong>第四层：人才选拔体系。</strong>诸葛亮善于发现和培养人才——姜维、蒋琬、费祎、董允，都出自他的举荐和培养。他留下的不是一个人的谋略，而是一套可以持续运行的人才机器。</p>
+    <div class="insight-box">
+      <p><strong>💡 核心洞察：</strong>诸葛亮之所以能成为"千古第一丞相"，不在于某一场战役的奇谋，而在于他是一个真正的<strong>体系构建者</strong>。他能把"打天下"和"治天下"统一起来，这在三国谋士中是独一无二的。</p>
+    </div>
+  </div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header">
+    <span class="chapter-num">叁</span>
+    <h2>经典计策：六策定蜀汉</h2>
+  </div>
+  <div class="chapter-body">
+    <p><strong>【隆中对】</strong>207年，刘备三顾茅庐。诸葛亮在草庐中娓娓道来，精准分析了天下大势：曹操占据天时、孙权占据地利、刘备应该占据人和——取荆州为跳板、夺益州为根基、结好孙权、待天下有变。这份战略规划书，<strong>直接定义了此后整个蜀汉政权的国策方向。</strong></p>
+    <p><strong>【联吴抗曹】</strong>208年赤壁之战前夕，诸葛亮亲赴江东，以"舌战群儒"促成孙刘联盟。他精准把握了孙权的心理底线——不能降曹但也不愿被刘备利用，以"借荆州"为筹码达成了历史性的合作。没有这份联盟，赤壁之战胜负难料。</p>
+    <p><strong>【七擒孟获】</strong>225年南征，诸葛亮采取了"攻心为上"的罕见策略——对南中首领孟获七擒七纵。这不是军事上的最优解，却是政治上的最高解：一劳永逸地平定了南中，将蛮族转化为蜀汉的兵源和粮仓，确保了北伐无后顾之忧。</p>
+    <p><strong>【空城计】</strong>尽管《三国演义》中的空城计是文学虚构，但历史上诸葛亮确实多次使用疑兵和虚张声势的战术。在第一次北伐撤退时，他亲自断后，以少量兵力迷惑司马懿大军，成功全身而退——这种"以虚击实"的胆略，恰是诸葛军事智慧的精髓。</p>
+    <p><strong>【八阵图】</strong>诸葛亮的军事阵法集大成之作。八阵图并非传说中呼风唤雨的法术，而是一套高度灵活的步兵方阵系统——可以快速变换队形应对不同战场情况。杜甫赞曰：<em>"功盖三分国，名成八阵图。"</em></p>
+    <p><strong>【木牛流马】</strong>一种改良的运输工具，用于解决蜀道运粮的难题。虽然具体形制已经失传，但可以确定的是：诸葛亮在军事工程学上投入了大量精力，他可能是中国历史上第一个将"后勤工程"上升到战略高度的军事家。</p>
+  </div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header">
+    <span class="chapter-num">肆</span>
+    <h2>政治哲学：法治与德治的完美平衡</h2>
+  </div>
+  <div class="chapter-body">
+    <p>诸葛亮的政治哲学可以用一句话概括：<strong>以法治国，以德服人。</strong></p>
+    <p>他入蜀之后做的第一件事就是制定《蜀科》——一部完整的法典。在"人治"盛行的汉末三国，这种做法具有革命性。更难得的是，他不像商鞅那样严刑峻法，而是在法治的基础上融入了道德教化的元素。</p>
+    <p>他的政治实践中包含着深刻的<strong>权力制衡思想</strong>：设立"丞相府"和"尚书台"双轨制，让决策权和执行权适当分离；在地方上推行"察举制"与"考课制"并行，既有推荐也有考核；对南中地区实行"不留兵、不运粮"的自治式管理。</p>
+    <p>最令人动容的是他的<strong>政治自律</strong>。身居丞相之位，家中"桑八百株，薄田十五顷"，不敛财、不纳妾、不让子弟享受特权。临终前上表：<em>"臣死之日，不使内有余帛，外有赢财。"</em>这种极致的廉政自律，放在任何时代都是楷模。</p>
+    <div class="quote-block">
+      「鞠躬尽瘁，死而后已。」—— 诸葛亮《后出师表》
+    </div>
+  </div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header">
+    <span class="chapter-num">伍</span>
+    <h2>命运转折：理想主义者与现实的博弈</h2>
+  </div>
+  <div class="chapter-body">
+    <p>诸葛亮命运的悲剧性在于：<strong>他是一个在错误时代坚持正确理想的人。</strong></p>
+    <ul class="timeline-list">
+      <li><strong>181年：</strong>生于琅琊阳都，幼年丧母</li>
+      <li><strong>194年（13岁）：</strong>随叔父诸葛玄避乱荆州，在隆中隐居耕读</li>
+      <li><strong>207年（27岁）：</strong>刘备三顾茅庐，《隆中对》出，诸葛亮出山</li>
+      <li><strong>208年（28岁）：</strong>赤壁之战，联吴抗曹，奠定三分格局</li>
+      <li><strong>214年（34岁）：</strong>入主益州，开始治国理政</li>
+      <li><strong>221年（41岁）：</strong>刘备称帝，诸葛亮任丞相</li>
+      <li><strong>223年（43岁）：</strong>白帝城托孤，刘备托付后主刘禅于诸葛亮</li>
+      <li><strong>225年（45岁）：</strong>南征平定南中，七擒孟获</li>
+      <li><strong>227年（47岁）：</strong>上《出师表》，第一次北伐</li>
+      <li><strong>228年（48岁）：</strong>街亭失守，挥泪斩马谡，第一次北伐失败</li>
+      <li><strong>234年（54岁）：</strong>第六次北伐，病逝于五丈原</li>
+    </ul>
+    <p>诸葛亮一生最大的转折点是<strong>街亭失守</strong>。马谡违背部署导致第一次北伐功亏一篑。他挥泪斩马谡，同时上表自贬三级——这种严于律己的品格令人钦佩，但也反映出他<strong>用人上的一个盲区：过度信任亲信。</strong></p>
+    <p>五丈原的秋风，吹散的是一个理想主义者的最后执念。诸葛亮至死都在北伐，明知国力悬殊却不肯放弃。有人说这是固执，有人说这是忠诚——也许两者都有。但不可否认的是：<strong>正是这种"明知不可为而为之"的精神，让诸葛亮超越了普通谋士，成为一座精神图腾。</strong></p>
+  </div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header">
+    <span class="chapter-num">陆</span>
+    <h2>历史功过：被神化的凡人</h2>
+  </div>
+  <div class="chapter-body">
+    <p><strong>历史贡献：</strong>诸葛亮以一己之力，将一个漂泊四方、几无立锥之地的流亡集团，打造成屹立西南四十余年的政权。他在法制建设、经济发展、民族政策、人才选拔方面的成就，远远超过了他的军事成就——<strong>他是政治家，其次才是军事家。</strong>陈寿在《三国志》中评价他"治戎为长，奇谋为短，理民之干，优于将略"，这个评价是公允的。</p>
+    <p><strong>历史局限：</strong>六出祁山而无功，固然有国力悬殊的客观因素，但诸葛亮在战略上确实存在"过于谨慎"的问题。魏延曾建议子午谷奇袭，被诸葛亮否决——这个决策至今仍有争议。此外，他事必躬亲的管理风格也导致了他过度劳累，以及后继人才培养的迟滞。</p>
+    <p><strong>被神化的问题：</strong>《三国演义》将诸葛亮塑造成了"多智而近妖"的完美人物——借东风、草船借箭、空城计等大多为文学创作。历史上的诸葛亮是一个会犯错的、会疲惫的、有血有肉的政治家。<strong>把诸葛亮还原为"人"，比把他当作"神"更有教育意义。</strong></p>
+  </div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header">
+    <span class="chapter-num">柒</span>
+    <h2>趣事轶闻：卧龙的人性之光</h2>
+  </div>
+  <div class="chapter-body">
+    <p><strong>「丑妻黄月英」：</strong>诸葛亮娶了名士黄承彦的女儿黄月英。据说黄月英头发黄、皮肤黑，在当时被看作"丑女"。但黄承彦对诸葛亮说："闻君择妇，身有丑女，黄头黑色，而才堪匹配。"诸葛亮毫不犹豫地答应了。事实证明，黄月英才智过人，是诸葛亮的贤内助。这个故事告诉我们：诸葛亮的择偶标准是<strong>才能而非容貌</strong>——他一生都在做"正确"而不是"好看"的选择。</p>
+    <p><strong>「好为《梁父吟》」：</strong>诸葛亮在隆中隐居时，"好为《梁父吟》"。《梁父吟》是一首关于"二桃杀三士"的悲歌——晏子用两个桃子逼死了三个勇士。一个27岁的青年，反复吟唱一首关于"权谋致死"的歌曲，这暗示了诸葛亮<strong>对权力和政治悲剧的深刻思考。</strong></p>
+    <p><strong>「诫子书」：</strong>诸葛亮临终前写给儿子诸葛瞻的<em>《诫子书》</em>只有86个字，却成了中国历史上最著名的家训：<em>"夫君子之行，静以修身，俭以养德。非淡泊无以明志，非宁静无以致远。"</em>这86个字，浓缩了诸葛亮一生的价值观。</p>
+    <p><strong>「死诸葛走生仲达」：</strong>五丈原病逝后，蜀军秘不发丧，按诸葛亮生前的部署缓缓撤退。司马懿追至，见蜀军阵容严整，怀疑诸葛亮诈死诱敌，不敢追击。当地百姓遂有谚语：<em>"死诸葛走生仲达。"</em>这个故事既体现了诸葛亮的"威名"之盛，也折射出司马懿的谨慎性格。</p>
+  </div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header">
+    <span class="chapter-num">捌</span>
+    <h2>现实启示：卧龙留给我们的八条生命智慧</h2>
+  </div>
+  <div class="chapter-body">
+    <p><strong>1. 战略规划是成功的起点。</strong>诸葛亮的《隆中对》告诉我们，任何事业都需要先有清晰的战略蓝图。没有规划的努力，常常是盲目的努力。</p>
+    <p><strong>2. 制度比个人更重要。</strong>诸葛亮在蜀汉建立了完整的法律、经济、人才体系。个人的生命有限，但制度可以延续。真正的领导者是"建体系"而非"当英雄"。</p>
+    <p><strong>3. 终身学习的力量。</strong>诸葛亮在隆中十年，耕读不辍。他在政治、军事、法律、工程、文学多个领域都有深厚造诣——这种跨学科的学习能力，是今天的"通才"精神。</p>
+    <p><strong>4. 自律是最高的修养。</strong>诸葛亮的廉政自律到达了极致——身居丞相，"不使内有余帛，外有赢财"。自律不是束缚，而是自由的最高形式。</p>
+    <p><strong>5. 学会接受不完美的结果。</strong>六出祁山无功而返，诸葛亮至死未能完成北伐。但他没有放弃——这种"明知不可为而为之"的勇气，本身就是生命的意义。</p>
+    <p><strong>6. 团队建设是领导者的第一要务。</strong>诸葛亮培养的蒋琬、费祎、姜维支撑了蜀汉二十余年。真正的领导者，不是自己多厉害，而是能培养多少厉害的人。</p>
+    <p><strong>7. 品牌建设的事半功倍。</strong>27岁的诸葛亮让47岁的刘备三顾茅庐——他可能是中国历史上个人品牌做得最成功的人之一。让正确的人找到你，比你去寻找机会更重要。</p>
+    <p><strong>8. 淡泊以明志，宁静以致远。</strong>这八个字是诸葛亮留给后世最宝贵的智慧。在信息爆炸的今天，"静"和"淡"恰恰是最稀缺的品质。</p>
+    <div class="insight-box">
+      <p><strong>🌟 终极启示：</strong>诸葛亮的一生告诉我们——杰出不等于完美，伟大不等于无憾。真正的智慧，是接受自己的局限，但在自己的舞台上做到极致。鞠躬尽瘁，死而后已——这八个字，不是口号，而是一种活法。</p>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="share-section">
+  <h3>探索其他谋士</h3>
+  <div class="share-nav">
+    <a href="guojia.html">郭嘉 · 鬼才</a>
+    <a href="simayi.html">司马懿 · 冢虎</a>
+    <a href="zhouyu.html">周瑜 · 美周郎</a>
+    <a href="pangtong.html">庞统 · 凤雏</a>
+    <a href="xunyu.html">荀彧 · 王佐之才</a>
+    <a href="../index.html">返回谋士名录</a>
+  </div>
+</div>
+
+<footer class="footer">
+  <p>三国谋略志 · Sanguo Strategy Academy</p>
+  <p>深度解析三国谋士的谋略思想与政治智慧</p>
+  <p style="margin-top:12px;font-size:.75rem">© 三策智库 · 课程内容持续更新</p>
+</footer>
+
+</body>
+</html>

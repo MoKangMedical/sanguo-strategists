@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>三国谋略志 — 三国谋士全景课程</title>
+<meta name="description" content="精选三国时期魏、蜀、吴及群雄阵营的核心谋士，为每一位策士打造深度课程。八维解析人物小传、谋略思想、经典计策、政治哲学、命运转折、历史功过、趣事轶闻与现实启示，带你读懂三国，读透谋略。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#07070a;--bg2:#0a0a10;--card:#121218;--card2:#18181f;--card3:#1e1e27;--border:#22222d;--border2:#2e2e3a;--text:#f5f5f7;--text2:#a0a0ab;--text3:#656570;--red:#d4382b;--red-light:#f0523f;--red-dark:#a82018;--gold:#c9a344;--gold-light:#e2b94f;--blue:#3b82f6;--green:#22c55e;--serif:'Noto Serif SC',serif;--sans:'Inter',-apple-system,sans-serif;--radius:14px;--radius-lg:20px}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.85;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:var(--gold);text-decoration:none}
+
+/* Nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,7,10,.88);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom:1px solid rgba(255,255,255,.06);height:60px;display:flex;align-items:center}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 28px;width:100%;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:8px;font-family:var(--serif);font-size:.95rem;font-weight:700;color:var(--red-light)}
+.nav-links{display:flex;gap:24px;align-items:center}
+.nav-link{color:var(--text3);font-size:.82rem;transition:color .2s}
+.nav-link:hover{color:var(--text)}
+
+/* Hero */
+.hero{text-align:center;padding:120px 28px 80px;max-width:900px;margin:0 auto}
+.hero-badge{display:inline-block;font-size:.7rem;font-weight:600;color:var(--red-light);background:rgba(212,56,43,.08);border:1px solid rgba(212,56,43,.15);padding:6px 18px;border-radius:20px;margin-bottom:20px;letter-spacing:.08em}
+.hero h1{font-family:var(--serif);font-size:clamp(2.2rem,5.5vw,3.5rem);font-weight:900;line-height:1.2;margin-bottom:16px;background:linear-gradient(135deg,var(--text) 30%,var(--red-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero-tagline{font-size:1.15rem;color:var(--text2);margin-bottom:12px;font-weight:400}
+.hero-desc{font-size:.93rem;color:var(--text3);max-width:640px;margin:0 auto 32px;line-height:1.8}
+.hero-stats{display:flex;gap:32px;justify-content:center;flex-wrap:wrap;margin-bottom:40px}
+.hero-stat{text-align:center}
+.hero-stat-num{font-family:var(--serif);font-size:2.2rem;font-weight:900;color:var(--red-light);line-height:1.2}
+.hero-stat-label{font-size:.75rem;color:var(--text3)}
+.hero-divider{width:1px;background:var(--border)}
+
+/* Quick Nav */
+.quick-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:60px;padding:0 28px;max-width:900px;margin-left:auto;margin-right:auto}
+.quick-nav a{padding:6px 16px;border-radius:20px;font-size:.78rem;color:var(--text3);border:1px solid transparent;transition:all .2s;background:var(--card2)}
+.quick-nav a:hover{border-color:var(--red-dark);color:var(--red-light)}
+
+/* Main content */
+.main-content{max-width:1100px;margin:0 auto;padding:0 28px 60px}
+
+/* Faction sections */
+.faction-section{margin-bottom:48px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;transition:border-color .3s}
+.faction-section:hover{border-color:rgba(212,56,43,.12)}
+.faction-header{padding:22px 28px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center}
+.faction-icon{font-size:1.6rem;margin-right:8px}
+.faction-title{font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--text);margin:0;display:flex;align-items:center;gap:8px}
+.faction-count{font-size:.78rem;color:var(--text3);background:var(--card2);padding:4px 14px;border-radius:20px}
+.faction-wei .faction-header{border-left:3px solid #3b5998}
+.faction-shu .faction-header{border-left:3px solid #22c55e}
+.faction-wu .faction-header{border-left:3px solid #e2b94f}
+.faction-qun .faction-header{border-left:3px solid #8b5cf6}
+
+.char-grid{padding:24px 28px}
+.char-section{margin-bottom:20px}
+.char-section:last-child{margin-bottom:0}
+.char-section-label{font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.label-sm{color:#a78bfa}
+.label-wen{color:#3b82f6}
+.label-wu{color:#22c55e}
+.label-quan{color:#e2b94f}
+.char-links{display:flex;flex-wrap:wrap;gap:6px}
+.char-link{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;background:var(--card2);border-radius:8px;font-size:.85rem;color:var(--text2);transition:all .2s;border:1px solid transparent}
+.char-link:hover{border-color:var(--red-dark);color:var(--text);background:var(--card3)}
+.char-title{font-size:.7rem;color:var(--text3)}
+
+/* Search & Sort Bar */
+.search-bar{display:flex;gap:10px;justify-content:center;align-items:center;margin-bottom:28px;flex-wrap:wrap;max-width:700px;margin-left:auto;margin-right:auto}
+.search-input{flex:1;min-width:200px;padding:10px 18px;background:var(--card2);border:1px solid var(--border);border-radius:10px;color:var(--text);font-size:.88rem;outline:none;transition:border-color .2s;font-family:var(--sans)}
+.search-input:focus{border-color:var(--red-light)}
+.search-input::placeholder{color:var(--text3)}
+
+/* Footer */
+.footer{text-align:center;padding:48px 28px;border-top:1px solid var(--border);color:var(--text3);font-size:.82rem}
+.footer a{color:var(--gold)}
+.footer p{margin:4px 0}
+
+/* Hero CTA */
+.hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+.hero-cta-btn{padding:14px 36px;border-radius:12px;font-size:.95rem;font-weight:600;cursor:pointer;transition:all .2s;font-family:var(--serif);text-decoration:none;display:inline-block;border:none}
+.hero-cta-primary{background:linear-gradient(135deg,var(--red-dark),var(--red));color:#fff}
+.hero-cta-primary:hover{background:var(--red-light);transform:translateY(-1px)}
+.hero-cta-secondary{border:1px solid rgba(212,56,43,.3);background:transparent;color:var(--red-light)}
+.hero-cta-secondary:hover{border-color:var(--red-light);background:rgba(212,56,43,.06)}
+
+/* Mobile hamburger */
+.nav-hamburger{display:none;background:none;border:none;color:var(--text);cursor:pointer;padding:4px;font-size:1.3rem;line-height:1}
+@media(max-width:768px){
+  .nav-hamburger{display:block}
+  .nav-links{display:none;position:absolute;top:60px;left:0;right:0;background:rgba(7,7,10,.95);backdrop-filter:blur(24px);flex-direction:column;gap:0;padding:12px 0;border-bottom:1px solid var(--border)}
+  .nav-links.open{display:flex}
+  .nav-links .nav-link{padding:12px 28px;font-size:.9rem;border-bottom:1px solid rgba(255,255,255,.04)}
+  .search-bar{flex-direction:column;gap:8px;padding:0 16px}
+  .search-input{width:100%}
+  .char-grid{overflow-x:auto;-webkit-overflow-scrolling:touch}
+}
+@media(max-width:640px){
+  .hero{padding:100px 16px 48px}
+  .hero h1{font-size:1.8rem}
+  .hero-stats{gap:16px}
+  .hero-stat-num{font-size:1.6rem}
+  .faction-header{padding:16px 18px}
+  .char-grid{padding:16px 18px}
+  .main-content{padding:0 16px 40px}
+}
+
+#no-results{display:none;text-align:center;padding:40px;color:var(--text3);font-size:.95rem}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <svg width="22" height="22" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="12" stroke="#d4382b" stroke-width="1.5"/><path d="M8 12l4 6h8l-4-6z" stroke="#d4382b" stroke-width="1.5" fill="none"/><circle cx="14" cy="9" r="2" fill="#d4382b"/></svg>
+      三国谋略志
+    </a>
+    <button class="nav-hamburger" onclick="this.nextElementSibling.classList.toggle('open')">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#all-strategists" class="nav-link">全部谋士</a>
+      <a href="#wei" class="nav-link">曹魏</a>
+      <a href="#shu" class="nav-link">蜀汉</a>
+      <a href="#wu" class="nav-link">东吴</a>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-badge">SAN GUO STRATEGY ACADEMY</div>
+  <h1>三国谋略志</h1>
+  <p class="hero-tagline">运筹帷幄之中，决胜千里之外</p>
+  <p class="hero-desc">精研三国时期魏、蜀、吴及群雄阵营的核心谋士，以八维维度深度解析每一位策士的谋略思想、经典计策、政治智慧与人生启示。从鬼才郭嘉到卧龙诸葛，从冢虎司马懿到凤雏庞统——读懂三国，读透谋略。</p>
+  
+  <div class="hero-stats">
+    <div class="hero-stat"><div class="hero-stat-num">40</div><div class="hero-stat-label">核心谋士</div></div>
+    <div class="hero-divider"></div>
+    <div class="hero-stat"><div class="hero-stat-num">四</div><div class="hero-stat-label">大阵营</div></div>
+    <div class="hero-divider"></div>
+    <div class="hero-stat"><div class="hero-stat-num">八</div><div class="hero-stat-label">维深度解析</div></div>
+    <div class="hero-divider"></div>
+    <div class="hero-stat"><div class="hero-stat-num">三</div><div class="hero-stat-label">国争霸</div></div>
+  </div>
+
+  <div class="hero-cta">
+    <a href="#all-strategists" class="hero-cta-btn hero-cta-primary">开始研习 →</a>
+    <a href="#wei" class="hero-cta-btn hero-cta-secondary">按阵营浏览</a>
+  </div>
+</section>
+
+<div class="search-bar">
+  <input type="text" class="search-input" id="searchInput" placeholder="搜索谋士...（如：诸葛亮、郭嘉、周瑜）" oninput="filterStrategists()">
+</div>
+
+<div class="quick-nav">
+  <a href="#wei">🏴 曹魏谋士</a>
+  <a href="#shu">🏴 蜀汉谋士</a>
+  <a href="#wu">🏴 东吴谋士</a>
+  <a href="#qun">🏴 群雄谋士</a>
+</div>
+
+<div id="all-strategists" class="main-content">
+
+<!-- ===== 曹魏阵营 ===== -->
+<div class="faction-section faction-wei" id="wei">
+  <div class="faction-header">
+    <h2 class="faction-title">
+      <span class="faction-icon">🏴</span> 曹魏阵营 · 谋士集团
+    </h2>
+    <span class="faction-count">12位谋士</span>
+  </div>
+  <div class="char-grid">
+    
+    <!-- 核心谋主 -->
+    <div class="char-section">
+      <div class="char-section-label label-sm">核心谋主</div>
+      <div class="char-links">
+        <a href="courses/guojia.html" class="char-link">郭嘉 <span class="char-title">鬼才</span></a>
+        <a href="courses/simayi.html" class="char-link">司马懿 <span class="char-title">冢虎</span></a>
+        <a href="courses/xunyu.html" class="char-link">荀彧 <span class="char-title">王佐之才</span></a>
+        <a href="courses/xunyou.html" class="char-link">荀攸 <span class="char-title">谋主</span></a>
+        <a href="courses/jiaxu.html" class="char-link">贾诩 <span class="char-title">毒士</span></a>
+      </div>
+    </div>
+
+    <!-- 重要谋臣 -->
+    <div class="char-section">
+      <div class="char-section-label label-wen">重要谋臣</div>
+      <div class="char-links">
+        <a href="courses/chengyu.html" class="char-link">程昱 <span class="char-title">刚毅谋臣</span></a>
+        <a href="courses/liuye.html" class="char-link">刘晔 <span class="char-title">发明家谋士</span></a>
+        <a href="courses/chenqun.html" class="char-link">陈群 <span class="char-title">九品中正制创立者</span></a>
+        <a href="courses/mancong.html" class="char-link">满宠 <span class="char-title">酷吏谋臣</span></a>
+        <a href="courses/zhonghui.html" class="char-link">钟会 <span class="char-title">野心策士</span></a>
+        <a href="courses/dengai.html" class="char-link">邓艾 <span class="char-title">灭蜀主帅</span></a>
+        <a href="courses/xuyou.html" class="char-link">许攸 <span class="char-title">官渡关键</span></a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ===== 蜀汉阵营 ===== -->
+<div class="faction-section faction-shu" id="shu">
+  <div class="faction-header">
+    <h2 class="faction-title">
+      <span class="faction-icon">🏴</span> 蜀汉阵营 · 智囊天团
+    </h2>
+    <span class="faction-count">11位谋士</span>
+  </div>
+  <div class="char-grid">
+    
+    <!-- 核心谋主 -->
+    <div class="char-section">
+      <div class="char-section-label label-sm">核心谋主</div>
+      <div class="char-links">
+        <a href="courses/zhugeliang.html" class="char-link">诸葛亮 <span class="char-title">卧龙</span></a>
+        <a href="courses/pangtong.html" class="char-link">庞统 <span class="char-title">凤雏</span></a>
+        <a href="courses/fazheng.html" class="char-link">法正 <span class="char-title">蜀汉谋主</span></a>
+        <a href="courses/jiangwei.html" class="char-link">姜维 <span class="char-title">天水麒麟</span></a>
+      </div>
+    </div>
+
+    <!-- 重要谋臣 -->
+    <div class="char-section">
+      <div class="char-section-label label-wen">重要谋臣</div>
+      <div class="char-links">
+        <a href="courses/xushu.html" class="char-link">徐庶 <span class="char-title">身在曹营心在汉</span></a>
+        <a href="courses/masu.html" class="char-link">马谡 <span class="char-title">纸上谈兵</span></a>
+        <a href="courses/jiangwan.html" class="char-link">蒋琬 <span class="char-title">后继丞相</span></a>
+        <a href="courses/feiyi.html" class="char-link">费祎 <span class="char-title">守成良相</span></a>
+        <a href="courses/jianyong.html" class="char-link">简雍 <span class="char-title">早期谋士</span></a>
+        <a href="courses/sunqian.html" class="char-link">孙乾 <span class="char-title">外交使者</span></a>
+        <a href="courses/mizhu.html" class="char-link">糜竺 <span class="char-title">投资人谋士</span></a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ===== 东吴阵营 ===== -->
+<div class="faction-section faction-wu" id="wu">
+  <div class="faction-header">
+    <h2 class="faction-title">
+      <span class="faction-icon">🏴</span> 东吴阵营 · 江东智囊
+    </h2>
+    <span class="faction-count">8位谋士</span>
+  </div>
+  <div class="char-grid">
+    
+    <!-- 核心谋主 -->
+    <div class="char-section">
+      <div class="char-section-label label-sm">核心谋主</div>
+      <div class="char-links">
+        <a href="courses/zhouyu.html" class="char-link">周瑜 <span class="char-title">美周郎</span></a>
+        <a href="courses/lusu.html" class="char-link">鲁肃 <span class="char-title">忠厚长者</span></a>
+        <a href="courses/lvmeng.html" class="char-link">吕蒙 <span class="char-title">士别三日</span></a>
+        <a href="courses/luxun.html" class="char-link">陆逊 <span class="char-title">火烧连营</span></a>
+      </div>
+    </div>
+
+    <!-- 重要谋臣 -->
+    <div class="char-section">
+      <div class="char-section-label label-wen">重要谋臣</div>
+      <div class="char-links">
+        <a href="courses/zhangzhao.html" class="char-link">张昭 <span class="char-title">江东老臣</span></a>
+        <a href="courses/zhugejin.html" class="char-link">诸葛瑾 <span class="char-title">诸葛之长兄</span></a>
+        <a href="courses/guyong.html" class="char-link">顾雍 <span class="char-title">东吴丞相</span></a>
+        <a href="courses/buzhi.html" class="char-link">步骘 <span class="char-title">东吴重臣</span></a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ===== 群雄阵营 ===== -->
+<div class="faction-section faction-qun" id="qun">
+  <div class="faction-header">
+    <h2 class="faction-title">
+      <span class="faction-icon">🏴</span> 群雄阵营 · 各为其主
+    </h2>
+    <span class="faction-count">9位谋士</span>
+  </div>
+  <div class="char-grid">
+    
+    <!-- 袁绍阵营谋士 -->
+    <div class="char-section">
+      <div class="char-section-label label-wu">袁绍阵营</div>
+      <div class="char-links">
+        <a href="courses/tianfeng.html" class="char-link">田丰 <span class="char-title">刚直不阿</span></a>
+        <a href="courses/jushou.html" class="char-link">沮授 <span class="char-title">战略大师</span></a>
+        <a href="courses/shenpei.html" class="char-link">审配 <span class="char-title">忠烈谋臣</span></a>
+        <a href="courses/fengji.html" class="char-link">逢纪 <span class="char-title">袁绍心腹</span></a>
+        <a href="courses/guotu.html" class="char-link">郭图 <span class="char-title">谗言构陷</span></a>
+      </div>
+    </div>
+
+    <!-- 其他阵营谋士 -->
+    <div class="char-section">
+      <div class="char-section-label label-quan">其他阵营</div>
+      <div class="char-links">
+        <a href="courses/chengong.html" class="char-link">陈宫 <span class="char-title">吕布谋士</span></a>
+        <a href="courses/liru.html" class="char-link">李儒 <span class="char-title">董卓谋主</span></a>
+        <a href="courses/zhangsong.html" class="char-link">张松 <span class="char-title">献图之人</span></a>
+        <a href="courses/yanpu.html" class="char-link">阎圃 <span class="char-title">张鲁谋士</span></a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div id="no-results">未找到匹配的谋士，请尝试其他关键词</div>
+
+</div>
+
+<footer class="footer">
+  <p>三国谋略志 · Sanguo Strategy Academy</p>
+  <p>深度解析三国谋士的谋略思想与政治智慧</p>
+  <p style="margin-top:12px;font-size:.75rem">© 三策智库 · 课程内容持续更新</p>
+</footer>
+
+<script>
+function filterStrategists() {
+  const query = document.getElementById('searchInput').value.toLowerCase().trim();
+  const sections = document.querySelectorAll('.faction-section');
+  const allLinks = document.querySelectorAll('.char-link');
+  const noResults = document.getElementById('no-results');
+  let visibleCount = 0;
+
+  if (!query) {
+    sections.forEach(s => s.style.display = '');
+    allLinks.forEach(l => l.style.display = '');
+    noResults.style.display = 'none';
+    return;
+  }
+
+  allLinks.forEach(link => {
+    const text = link.textContent.toLowerCase();
+    if (text.includes(query)) {
+      link.style.display = '';
+      visibleCount++;
+    } else {
+      link.style.display = 'none';
+    }
+  });
+
+  // Show/hide sections - show if any link visible
+  document.querySelectorAll('.faction-section').forEach(section => {
+    const hasVisible = section.querySelectorAll('.char-link[style*="display:"]').length < section.querySelectorAll('.char-link').length;
+    const allHidden = section.querySelectorAll('.char-link').length === 0 ||
+      (query && !Array.from(section.querySelectorAll('.char-link')).some(l => l.style.display !== 'none'));
+    section.style.display = allHidden || !hasVisible ? 'none' : '';
+  });
+
+  if (query) {
+    const anyVisible = Array.from(allLinks).some(l => l.style.display !== 'none');
+    noResults.style.display = anyVisible ? 'none' : 'block';
+  }
+}
+
+document.querySelectorAll('.nav-link').forEach(link => {
+  link.addEventListener('click', function(e) {
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    document.getElementById('navLinks').classList.remove('open');
+  });
+});
+</script>
+</body>
+</html>

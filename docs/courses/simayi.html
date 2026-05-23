@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>司马懿 — 冢虎 · 三国谋略志</title>
+<meta name="description" content="深度解析三国终极赢家司马懿：隐忍三十年的韬晦大师、高平陵之变的致命一击、熬死所有对手的生存智慧。八维课程涵盖小传、谋略思想、经典计策、政治哲学、命运转折、历史功过、趣事轶闻、现实启示。">
+<link rel="stylesheet" href="../index.html">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#07070a;--bg2:#0a0a10;--card:#121218;--card2:#18181f;--card3:#1e1e27;--border:#22222d;--text:#f5f5f7;--text2:#a0a0ab;--text3:#656570;--red:#d4382b;--red-light:#f0523f;--gold:#c9a344;--blue:#3b82f6;--serif:'Noto Serif SC',serif;--sans:'Inter',-apple-system,sans-serif;--radius:14px;--radius-lg:20px}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.85;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:var(--gold);text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,7,10,.88);backdrop-filter:blur(24px);border-bottom:1px solid rgba(255,255,255,.06);height:60px;display:flex;align-items:center}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 28px;width:100%;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:8px;font-family:var(--serif);font-size:.95rem;font-weight:700;color:var(--red-light)}
+.nav-back{color:var(--text3);font-size:.85rem;transition:color .2s}
+.nav-back:hover{color:var(--text)}
+.course-hero{text-align:center;padding:120px 28px 48px;max-width:900px;margin:0 auto}
+.course-badge{display:inline-block;font-size:.7rem;font-weight:600;color:var(--blue);background:rgba(59,130,246,.08);border:1px solid rgba(59,130,246,.15);padding:6px 18px;border-radius:20px;margin-bottom:16px;letter-spacing:.08em}
+.course-hero h1{font-family:var(--serif);font-size:clamp(2.5rem,6vw,4rem);font-weight:900;line-height:1.2;margin-bottom:8px;color:var(--text)}
+.course-hero .subtitle{font-family:var(--serif);font-size:1.3rem;color:var(--blue);margin-bottom:8px}
+.course-hero .era{font-size:.88rem;color:var(--text3)}
+.identity-card{max-width:700px;margin:0 auto 48px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden}
+.identity-card table{width:100%;border-collapse:collapse}
+.identity-card td,.identity-card th{padding:14px 20px;border-bottom:1px solid var(--border);font-size:.92rem}
+.identity-card th{color:var(--blue);font-weight:600;width:80px;text-align:right;white-space:nowrap}
+.identity-card td{color:var(--text)}
+.identity-card tr:last-child td,.identity-card tr:last-child th{border-bottom:none}
+.course-body{max-width:780px;margin:0 auto;padding:0 28px 80px}
+.chapter{margin-bottom:36px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;transition:border-color .3s}
+.chapter:hover{border-color:rgba(59,130,246,.15)}
+.chapter-header{padding:18px 28px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:12px}
+.chapter-num{font-family:var(--serif);font-size:1.2rem;font-weight:900;color:var(--blue);min-width:32px}
+.chapter h2{font-family:var(--serif);font-size:1.15rem;font-weight:700;color:var(--text);margin:0}
+.chapter-body{padding:20px 28px;font-size:.95rem;line-height:2;color:var(--text2)}
+.chapter-body p{margin-bottom:14px}
+.chapter-body p:last-child{margin-bottom:0}
+.chapter-body strong{color:var(--text);font-weight:600}
+.chapter-body em{color:var(--gold);font-style:normal}
+.timeline-list{list-style:none;padding:0}
+.timeline-list li{position:relative;padding-left:24px;margin-bottom:12px;color:var(--text2)}
+.timeline-list li::before{content:'';position:absolute;left:0;top:10px;width:8px;height:8px;background:var(--blue);border-radius:50%}
+.timeline-list li:not(:last-child)::after{content:'';position:absolute;left:3px;top:18px;width:2px;height:calc(100% - 4px);background:var(--border)}
+.insight-box{background:var(--card2);border-left:3px solid var(--blue);padding:16px 20px;border-radius:0 8px 8px 0;margin:16px 0;font-size:.9rem;color:var(--text2)}
+.footer{text-align:center;padding:48px 28px;border-top:1px solid var(--border);color:var(--text3);font-size:.82rem}
+.footer a{color:var(--gold)}
+.share-section{text-align:center;padding:40px 28px;max-width:700px;margin:0 auto}
+.share-section h3{font-family:var(--serif);font-size:1.1rem;color:var(--text);margin-bottom:16px}
+.share-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.share-nav a{padding:8px 20px;border-radius:8px;font-size:.85rem;color:var(--text3);border:1px solid var(--border);transition:all .2s}
+.share-nav a:hover{border-color:var(--blue);color:var(--text);background:var(--card2)}
+@media(max-width:640px){
+  .course-hero{padding:100px 16px 36px}
+  .course-hero h1{font-size:2rem}
+  .chapter-header{padding:14px 16px}
+  .chapter-body{padding:16px}
+  .identity-card td,.identity-card th{padding:10px 14px;font-size:.82rem}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-brand">
+      <svg width="20" height="20" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="12" stroke="#d4382b" stroke-width="1.5"/><path d="M8 12l4 6h8l-4-6z" stroke="#d4382b" stroke-width="1.5" fill="none"/><circle cx="14" cy="9" r="2" fill="#d4382b"/></svg>
+      三国谋略志
+    </a>
+    <a href="../index.html" class="nav-back">← 返回谋士名录</a>
+  </div>
+</nav>
+
+<section class="course-hero">
+  <div class="course-badge">曹魏 · 终极赢家</div>
+  <h1>司马懿</h1>
+  <p class="subtitle">冢虎</p>
+  <p class="era">三国 · 曹魏权臣 · 西晋奠基人（179—251）</p>
+</section>
+
+<div class="identity-card">
+  <table>
+    <tr><th>姓名</th><td>司马懿（字仲达）</td><th>称号</th><td>冢虎 · 三国终极赢家</td></tr>
+    <tr><th>阵营</th><td>曹魏 · 奠基西晋</td><th>生卒</th><td>179年—251年（73岁）</td></tr>
+    <tr><th>成就</th><td colspan="3">曹魏权臣、太傅，其子孙建立西晋统一三国</td></tr>
+  </table>
+</div>
+
+<div class="course-body">
+
+<div class="chapter">
+  <div class="chapter-header"><span class="chapter-num">壹</span><h2>人物小传：熬死所有对手的终极赢家</h2></div>
+  <div class="chapter-body">
+    <p>司马懿，字仲达，河内温县（今河南温县）人，出身世家大族。如果说诸葛亮是"明知不可为而为之"的理想主义者，司马懿就是<strong>"等得起、忍得住、熬得赢"的现实主义大师</strong>。</p>
+    <p>他的起点远不如诸葛亮耀眼。曹操时期，他只是一个边缘谋士；曹丕时期，他逐步进入决策核心；曹叡时期，他才终于掌握兵权；曹芳时期，他以71岁高龄发动高平陵政变，一举夺取权力。至此，他熬走了曹操、曹丕、曹叡三代君主，熬垮了诸葛亮、曹真、曹休等所有对手。</p>
+    <p><strong>冢虎</strong>——"冢"是坟墓，"虎"是猛兽。坟墓中的老虎，平时潜伏不动，一旦出穴便一击致命。这个称号完美诠释了司马懿的生存哲学：<strong>在所有人都以为你无害的时候，保持力量的积蓄；在对手最意想不到的时刻，给出致命一击。</strong></p>
+    <div class="insight-box">
+      <p><strong>🐯 冢虎哲学：</strong>司马懿的成功不是靠某一场战役的奇谋，而是靠一套"长期主义+耐心+关键时刻的果断"组合策略。他是三国最长寿的核心人物之一，也是唯一一个笑到最后的人。</p>
+    </div>
+  </div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header"><span class="chapter-num">贰</span><h2>谋略思想：隐忍、观察、一击致命</h2></div>
+  <div class="chapter-body">
+    <p>司马懿的谋略体系不是"奇谋妙计"，而是<strong>三个核心原则的极致运用</strong>：</p>
+    <p><strong>第一原则：永不主动暴露实力。</strong>曹操曾梦见"三马同槽"（司马懿和两个儿子将取代曹魏），对司马懿心生忌惮。司马懿的反应是——更加勤勉工作，连喂马这种小事都亲力亲为，成功打消了曹操的疑虑。这种"装老实"的功底，三国无人能及。</p>
+    <p><strong>第二原则：不打必败之仗。</strong>面对诸葛亮的北伐，司马懿采取了极其保守的"坚壁清野"战术，死守不出战。诸葛亮送他女人衣服羞辱他，他笑着穿上，问使者诸葛亮的饮食起居。他的逻辑很清楚：<strong>我打不过你，但我能耗死你。</strong>这个策略奏效了——诸葛亮最终在五丈原病逝，而司马懿毫发无伤。</p>
+    <p><strong>第三原则：等待唯一的机会。</strong>高平陵之变前，司马懿装病十年，骗过了政敌曹爽。当曹爽带着小皇帝出城祭陵时，司马懿在一天之内完成了政变、控制京城、号令天下——干净利落，没有给对手任何反击的机会。</p>
+    <div class="insight-box">
+      <p><strong>💡 现代启示：</strong>司马懿教会我们一个残酷但真实的道理——在实力不够的时候，生存是第一优先级。他不是最聪明的，不是最有才华的，但他一定是最有耐心的。在商业和职场中，"熬得住"往往比"打得赢"更重要。</p>
+    </div>
+  </div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header"><span class="chapter-num">叁</span><h2>经典计策：三策定乾坤</h2></div>
+  <div class="chapter-body">
+    <p><strong>【装病赚曹爽】</strong>这是司马懿最经典的表演。年近七十的他，在曹爽派来试探的使者面前装疯卖傻、流着口水、话都说不清楚。使者回报后，曹爽彻底放松了警惕。十年后，高平陵之变爆发，曹爽还在城外悠闲地祭祖，完全不知道该做什么——因为他的情报系统告诉他司马懿已经是个废人了。</p>
+    <p><strong>【克日擒孟达】</strong>孟达在曹魏和蜀汉之间反复横跳，暗中联络诸葛亮意图叛魏。司马懿得知消息后，先写信安抚孟达，然后率军八日急行军一千二百里，在孟达还没准备好防御时就兵临城下。孟达惊叹："吾举事八日而兵至城下，何其神速也！"十六天后城破，孟达被杀。这一战的关键在于速度——司马懿深知<strong>在情报战中，快一天就多一分胜算。</strong></p>
+    <p><strong>【高平陵之变】</strong>249年，曹爽陪同曹芳出城祭拜高平陵。71岁的司马懿在城中突然发难，关闭城门、占领武库、控制太后、发布诏书，整个政变在一日之内完成。最令人叫绝的是他的舆论操作：他指曹爽"败乱国典，内则僭拟，外专威权"，把自己包装成清君侧的忠臣——<strong>明明是篡权，却让天下人觉得他是在救国。</strong></p>
+  </div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header"><span class="chapter-num">肆</span><h2>政治哲学：现实主义者的生存法则</h2></div>
+  <div class="chapter-body">
+    <p>司马懿的政治哲学可以用四个字概括：<strong>生存至上</strong>。他不像荀彧那样为理想殉道，不像诸葛亮那样为忠诚燃尽，也不像曹操那样追求历史评价。他的唯一目标就是：活下来，并把权力传给下一代。</p>
+    <p>他的政治手腕中有几个关键特点：</p>
+    <p><strong>信息控制：</strong>司马懿极其重视情报。他把自己收到的所有情报都转化为决策优势，同时严格限制自己的信息外泄。高平陵之变之所以成功，关键就在于他成功地让自己的真实状态成了一个无人知晓的黑箱。</p>
+    <p><strong>时机选择：</strong>司马懿一生最精妙的不是"做什么"，而是"什么时候做"。高平陵之变等了十年——十年！这十年里多少机会被他放过，因为他知道条件还不够成熟。这种对时机的极致耐心，是任何快速成功者都无法理解的。</p>
+    <p><strong>家族传承：</strong>司马懿最大的政治遗产不是制度，而是家族。他精心培养了司马师、司马昭两个儿子，确保权力的平稳交接。从某种程度上说，<strong>他建的制度会被推翻，但他培养的家族延续了数百年。</strong></p>
+  </div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header"><span class="chapter-num">伍</span><h2>命运转折：从忠臣到权臣的蜕变</h2></div>
+  <div class="chapter-body">
+    <ul class="timeline-list">
+      <li><strong>179年：</strong>出生，河内司马氏世家</li>
+      <li><strong>201年（22岁）：</strong>被举荐，初入仕途</li>
+      <li><strong>208年（29岁）：</strong>曹操征辟，司马懿称病不出（第一次装病）</li>
+      <li><strong>208年同年：</strong>曹操威胁"若复盘桓，便收之"，司马懿被迫出仕</li>
+      <li><strong>220年（41岁）：</strong>曹丕继位，司马懿进入决策圈</li>
+      <li><strong>226年（47岁）：</strong>曹叡继位，司马懿开始掌握军权</li>
+      <li><strong>228年（49岁）：</strong>克日擒孟达，军事才能首次展现</li>
+      <li><strong>231-234年（52-55岁）：</strong>与诸葛亮对峙，坚守不出策略奏效</li>
+      <li><strong>238年（59岁）：</strong>远征辽东，平定公孙渊叛乱</li>
+      <li><strong>239年（60岁）：</strong>曹叡托孤，司马懿与曹爽共同辅政</li>
+      <li><strong>239-249年：</strong>被曹爽排挤，第二次装病，潜伏十年</li>
+      <li><strong>249年（71岁）：</strong>高平陵之变，夺取曹魏政权</li>
+      <li><strong>251年（73岁）：</strong>病逝</li>
+    </ul>
+    <p>司马懿一生命运的关键转折点有两个：<strong>239年的托孤</strong>（让他获得了最高的政治合法性）和<strong>249年的高平陵</strong>（让他从辅政大臣变成了实际掌权者）。这两步之间，是十年堪称完美的隐忍。</p>
+  </div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header"><span class="chapter-num">陆</span><h2>历史功过：最被低估的战略家</h2></div>
+  <div class="chapter-body">
+    <p><strong>历史贡献：</strong>司马懿是三国真正的终结者——没有他，曹魏政权可能在内斗中更早崩溃。他在军事上抵御了诸葛亮的北伐，平定了辽东叛乱；在政治上稳定了曹魏后期的朝局。他的子孙建立的西晋最终统一了分裂近百年的中国。</p>
+    <p><strong>历史争议：</strong>司马懿最大的"过"在于他的篡权方式和后续影响。高平陵之变中，他违背了自己的"洛水之誓"（发誓不杀曹爽，转头就灭其三族），开了中国历史上"誓言不值钱"的恶劣先例。此外，他建立的西晋只维持了短短几十年就陷入八王之乱和五胡乱华，某种程度上也是因为他只教了儿子们"夺权"而没有教"治国"。</p>
+    <p><strong>与诸葛亮的对比：</strong>诸葛亮死时蜀人痛哭，全国哀悼；司马懿死时却无人怀念。这说明了一个朴素但深刻的道理：<strong>权力的成功不等于人心的成功。</strong></p>
+  </div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header"><span class="chapter-num">柒</span><h2>趣事轶闻：冢虎的另一面</h2></div>
+  <div class="chapter-body">
+    <p><strong>「鹰视狼顾」：</strong>曹操听说司马懿有"鹰视狼顾之相"——眼睛像鹰一样锐利，走路时头可以向后转180度像狼一样（传说中的"狼顾"之相）。一次曹操故意在司马懿背后叫他，司马懿不自觉地展现了"狼顾"之姿，曹操自此对他心生警惕。这个传说后来成为"司马懿有反骨"的经典典故。</p>
+    <p><strong>「三马同槽」：</strong>曹操曾梦见三匹马在同一个槽里吃草料，醒后疑心"马"指的是司马家族。他警告曹丕："司马懿非人臣也，必预汝家事。"但曹丕没有听取——司马懿在他面前表现得太完美了。</p>
+    <p><strong>「洛水之誓的失信」：</strong>高平陵之变中，司马懿指着洛水发誓：只要曹爽交出权力，绝不杀他。曹爽相信了。结果政变成功后，司马懿违背誓言，将曹爽及其党羽全部诛灭三族。这一事件在中国的政治伦理中产生了深远影响——从此，"指洛水为誓"成了一句讽刺话，意思是"说一套做一套"。</p>
+    <p><strong>「古稀之年的政变」：</strong>司马懿发动高平陵之变时已经71岁。在现代社会，这个年龄的人大多已经退休在家含饴弄孙。但司马懿用事实证明：<strong>真正的权力争夺，不在乎年龄，而在乎时机。</strong></p>
+  </div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header"><span class="chapter-num">捌</span><h2>现实启示：冢虎的八条生存法则</h2></div>
+  <div class="chapter-body">
+    <p><strong>1. 耐心是最被低估的战略资源。</strong>司马懿等了十年才发动高平陵之变。大多数人的失败不是因为不够聪明，而是因为不够有耐心。</p>
+    <p><strong>2. 信息不对称是最大的竞争优势。</strong>让对手低估你、误判你、放松警惕——司马懿一生的成功都建立在这个基础之上。</p>
+    <p><strong>3. 不要在不该亮剑的时候亮剑。</strong>面对诸葛亮的羞辱，司马懿穿上女人的衣服。忍受羞辱不是软弱，而是为了在正确的时间给出致命一击。</p>
+    <p><strong>4. 活得久本身就是一种战略。</strong>司马懿熬死了曹操、曹丕、曹叡、诸葛亮……在所有对手都死了之后，他自然成了赢家。健康是任何长期战略的基础。</p>
+    <p><strong>5. 关键时刻要果断。</strong>高平陵之变只花了一天——十年隐忍，一日致命。真正的高手知道什么时候等，也知道什么时候不能再等。</p>
+    <p><strong>6. 培养接班人是最重要的工作。</strong>司马懿精心培养了司马师和司马昭，确保了权力的代际传递。个人的成功是有限的，家族/团队的成功才是长久的。</p>
+    <p><strong>7. 名声可弃，实力不可丢。</strong>司马懿不在乎别人怎么看他——装病、穿女装、违背誓言，只要能活下去并胜利，他什么都愿意做。</p>
+    <p><strong>8. 胜利者书写历史，但人心自有公论。</strong>司马懿赢了权力的游戏，但输掉了后世的口碑。这是给所有"唯结果论者"的警示——赢的方式和赢本身一样重要。</p>
+    <div class="insight-box">
+      <p><strong>🌟 终极启示：</strong>司马懿的一生是一场漫长的"隐忍-等待-爆发"循环。他不追求做英雄，只追求做赢家。这听起来不够浪漫，但在真实的世界里，这恰恰是最有效的生存策略。不过也请记住——如果赢得了一切却输掉了所有人的尊重，那算什么赢呢？</p>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="share-section">
+  <h3>探索其他谋士</h3>
+  <div class="share-nav">
+    <a href="guojia.html">郭嘉 · 鬼才</a>
+    <a href="zhugeliang.html">诸葛亮 · 卧龙</a>
+    <a href="zhouyu.html">周瑜 · 美周郎</a>
+    <a href="xunyu.html">荀彧 · 王佐之才</a>
+    <a href="jiaxu.html">贾诩 · 毒士</a>
+    <a href="../index.html">返回谋士名录</a>
+  </div>
+</div>
+
+<footer class="footer">
+  <p>三国谋略志 · Sanguo Strategy Academy</p>
+  <p>深度解析三国谋士的谋略思想与政治智慧</p>
+  <p style="margin-top:12px;font-size:.75rem">© 三策智库 · 课程内容持续更新</p>
+</footer>
+
+</body>
+</html>

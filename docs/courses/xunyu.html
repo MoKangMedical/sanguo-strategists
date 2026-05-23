@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>荀彧 — 王佐之才 · 三国谋略志</title>
+<meta name="description" content="深度解析三国谋士荀彧：王佐之才、曹操统一北方的幕后总设计师。八维课程涵盖小传、谋略思想、经典计策、政治哲学、命运转折、历史功过、趣事轶闻、现实启示。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#07070a;--bg2:#0a0a10;--card:#121218;--card2:#18181f;--card3:#1e1e27;--border:#22222d;--text:#f5f5f7;--text2:#a0a0ab;--text3:#656570;--red:#d4382b;--red-light:#f0523f;--gold:#c9a344;--accent:#3b82f6;--accent-rgba:rgba(59,130,246,.08);--serif:'Noto Serif SC',serif;--sans:'Inter',-apple-system,sans-serif;--radius:14px;--radius-lg:20px}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.85;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:var(--gold);text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,7,10,.88);backdrop-filter:blur(24px);border-bottom:1px solid rgba(255,255,255,.06);height:60px;display:flex;align-items:center}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 28px;width:100%;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:8px;font-family:var(--serif);font-size:.95rem;font-weight:700;color:var(--red-light)}
+.nav-back{color:var(--text3);font-size:.85rem;transition:color .2s}
+.nav-back:hover{color:var(--text)}
+.course-hero{text-align:center;padding:120px 28px 48px;max-width:900px;margin:0 auto}
+.course-badge{display:inline-block;font-size:.7rem;font-weight:600;color:var(--accent);background:var(--accent-rgba);border:1px solid var(--accent-rgba);padding:6px 18px;border-radius:20px;margin-bottom:16px;letter-spacing:.08em}
+.course-hero h1{font-family:var(--serif);font-size:clamp(2.5rem,6vw,4rem);font-weight:900;line-height:1.2;margin-bottom:8px;color:var(--text)}
+.course-hero .subtitle{font-family:var(--serif);font-size:1.3rem;color:var(--accent);margin-bottom:8px}
+.course-hero .era{font-size:.88rem;color:var(--text3)}
+.identity-card{max-width:700px;margin:0 auto 48px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden}
+.identity-card table{width:100%;border-collapse:collapse}
+.identity-card td,.identity-card th{padding:14px 20px;border-bottom:1px solid var(--border);font-size:.92rem}
+.identity-card th{color:var(--accent);font-weight:600;width:80px;text-align:right;white-space:nowrap}
+.identity-card td{color:var(--text)}
+.identity-card tr:last-child td,.identity-card tr:last-child th{border-bottom:none}
+.course-body{max-width:780px;margin:0 auto;padding:0 28px 80px}
+.chapter{margin-bottom:36px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;transition:border-color .3s}
+.chapter:hover{border-color:var(--accent-rgba)}
+.chapter-header{padding:18px 28px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:12px}
+.chapter-num{font-family:var(--serif);font-size:1.2rem;font-weight:900;color:var(--accent);min-width:32px}
+.chapter h2{font-family:var(--serif);font-size:1.15rem;font-weight:700;color:var(--text);margin:0}
+.chapter-body{padding:20px 28px;font-size:.95rem;line-height:2;color:var(--text2)}
+.chapter-body p{margin-bottom:14px}
+.chapter-body p:last-child{margin-bottom:0}
+.chapter-body strong{color:var(--text);font-weight:600}
+.chapter-body em{color:var(--gold);font-style:normal}
+.timeline-list{list-style:none;padding:0}
+.timeline-list li{position:relative;padding-left:24px;margin-bottom:12px;color:var(--text2)}
+.timeline-list li::before{content:'';position:absolute;left:0;top:10px;width:8px;height:8px;background:var(--accent);border-radius:50%}
+.timeline-list li:not(:last-child)::after{content:'';position:absolute;left:3px;top:18px;width:2px;height:calc(100% - 4px);background:var(--border)}
+.insight-box{background:var(--card2);border-left:3px solid var(--accent);padding:16px 20px;border-radius:0 8px 8px 0;margin:16px 0;font-size:.9rem;color:var(--text2)}
+.quote-block{background:var(--card2);padding:20px 24px;border-radius:8px;margin:16px 0;font-family:var(--serif);font-size:1.05rem;color:var(--gold);text-align:center;border:1px solid var(--border)}
+.footer{text-align:center;padding:48px 28px;border-top:1px solid var(--border);color:var(--text3);font-size:.82rem}
+.footer a{color:var(--gold)}
+.share-section{text-align:center;padding:40px 28px;max-width:700px;margin:0 auto}
+.share-section h3{font-family:var(--serif);font-size:1.1rem;color:var(--text);margin-bottom:16px}
+.share-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.share-nav a{padding:8px 20px;border-radius:8px;font-size:.85rem;color:var(--text3);border:1px solid var(--border);transition:all .2s}
+.share-nav a:hover{border-color:var(--accent);color:var(--text);background:var(--card2)}
+@media(max-width:640px){
+  .course-hero{padding:100px 16px 36px}
+  .course-hero h1{font-size:2rem}
+  .chapter-header{padding:14px 16px}
+  .chapter-body{padding:16px}
+  .identity-card td,.identity-card th{padding:10px 14px;font-size:.82rem}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-brand">
+      <svg width="20" height="20" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="12" stroke="#d4382b" stroke-width="1.5"/><path d="M8 12l4 6h8l-4-6z" stroke="#d4382b" stroke-width="1.5" fill="none"/><circle cx="14" cy="9" r="2" fill="#d4382b"/></svg>
+      三国谋略志
+    </a>
+    <a href="../index.html" class="nav-back">← 返回谋士名录</a>
+  </div>
+</nav>
+
+<section class="course-hero">
+  <div class="course-badge">曹魏 · 核心谋主</div>
+  <h1>荀彧</h1>
+  <p class="subtitle">王佐之才</p>
+  <p class="era">东汉末年 · 曹操首席谋士</p>
+</section>
+
+<div class="identity-card">
+  <table>
+    <tr><th>姓名</th><td>荀彧（字文若）</td><th>称号</th><td>王佐之才 · 曹操首席谋臣</td></tr>
+    <tr><th>阵营</th><td>曹魏</td><th>生卒</th><td>163年—212年（50岁）</td></tr>
+    <tr><th>主公</th><td colspan="3">曹操</td></tr>
+  </table>
+</div>
+
+<div class="course-body">
+
+<div class="chapter">
+  <div class="chapter-header"><span class="chapter-num">壹</span><h2>人物小传</h2></div>
+  <div class="chapter-body"><p>荀彧，字文若，颍川颍阴（今河南许昌）人，出身颍川荀氏——东汉最显赫的士族之一。少年时便被南阳名士何颙评为<strong>「王佐之才」</strong>。</p><p>初投袁绍，发觉袁绍难成大事后转投曹操。曹操见到荀彧后大喜：<em>「吾之子房也！」</em>此后二十余年，荀彧成为曹操最倚重的战略顾问——举荐了郭嘉、荀攸、钟繇等一大批人才。</p><p>然而荀彧的结局令人唏嘘。212年，曹操意图进爵魏公、加九锡，荀彧以「匡扶汉室」反对。曹操送空食盒——荀彧服毒自尽，年仅50岁。</p><div class='insight-box'><p><strong>🔍 核心矛盾：</strong>荀彧帮曹操建立了足以取代汉室的力量，却至死不愿看到汉室被取代。他为曹操推荐了几乎所有人才，却被自己建立的权力机器反噬。</p></div></div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header"><span class="chapter-num">贰</span><h2>谋略思想</h2></div>
+  <div class="chapter-body"><p>荀彧是<strong>全局规划型</strong>谋士——考虑的是整个政权的生存与发展。</p><p><strong>战略判断：</strong>官渡之战时曹操粮尽欲退兵，荀彧以楚汉相争为喻力劝坚持，最终逆转取胜。</p><p><strong>人才举荐：</strong>荀彧为曹操举荐了郭嘉、荀攸、钟繇、陈群等——曹操麾下最精锐的谋士团队几乎全部来自他的推荐。</p><p><strong>制度建设：</strong>推动屯田制、恢复礼法、安抚士族——他看到了没有制度的军事政权注定短命。</p></div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header"><span class="chapter-num">叁</span><h2>经典计策</h2></div>
+  <div class="chapter-body"><p><strong>【迎奉天子】</strong>荀彧最早提出「奉天子以令不臣」——帮曹操从「军阀」升级为「政权」。</p><p><strong>【官渡坚持策】</strong>曹操粮尽想退兵，荀彧以楚汉相争为喻力劝坚持到底。</p><p><strong>【四胜论】</strong>官渡战前从度、谋、武、德四方面论证曹操胜袁绍，稳定军心。</p></div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header"><span class="chapter-num">肆</span><h2>政治哲学</h2></div>
+  <div class="chapter-body"><p>荀彧的政治哲学是<strong>「扶汉而不愚汉」</strong>。他知道汉室已衰，但相信可以通过贤臣辅佐复兴。他的理想是「在汉室框架内建立新秩序」——这让他成了理想与现实之间的牺牲品。</p><p>另一个信念是<strong>「士族共治」</strong>——天下不应由一人统治，而应由最优秀的士人共同治理。</p></div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header"><span class="chapter-num">伍</span><h2>命运转折</h2></div>
+  <div class="chapter-body"><ul class='timeline-list'><li><strong>163年：</strong>出生，颍川荀氏</li><li><strong>191年（28岁）：</strong>弃袁绍投曹操</li><li><strong>196年（33岁）：</strong>建议迎奉天子于许都</li><li><strong>200年（37岁）：</strong>官渡力劝坚持</li><li><strong>212年（49岁）：</strong>反对曹操进爵魏公</li><li><strong>212年冬（50岁）：</strong>服毒自尽</li></ul><p>荀彧之死标志曹魏从「扶汉」到「代汉」的转折。</p></div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header"><span class="chapter-num">陆</span><h2>历史功过</h2></div>
+  <div class="chapter-body"><p><strong>历史贡献：</strong>荀彧是曹操政权的总设计师——迎奉天子、屯田制、士族联盟都是他主导的。</p><p><strong>历史局限：</strong>他在保全汉室的前提下建立新秩序，但这是不可调和的矛盾。</p></div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header"><span class="chapter-num">柒</span><h2>趣事轶闻</h2></div>
+  <div class="chapter-body"><p><strong>「吾之子房」：</strong>曹操称赞荀彧为他的张良——但讽刺的是张良辅佐刘邦取代了秦朝，荀彧却不愿看到汉朝被取代。</p><p><strong>「空食盒之谜」：</strong>曹操送空食盒——成了中国历史上最著名的政治暗示之一。</p><p><strong>「令君之香」：</strong>荀彧好熏香，所到之处香气不散，人称「荀令君」。</p></div>
+</div>
+
+<div class="chapter">
+  <div class="chapter-header"><span class="chapter-num">捌</span><h2>现实启示</h2></div>
+  <div class="chapter-body"><p><strong>1. 人才网络是最宝贵的遗产。</strong></p><p><strong>2. 制度的力量远大于个人能力。</strong></p><p><strong>3. 当价值观与领导者根本冲突时，及早抽身比被迫决裂好。</strong></p></div>
+</div>
+
+</div>
+
+<div class="share-section">
+  <h3>探索其他谋士</h3>
+  <div class="share-nav">
+    <a href="guojia.html">郭嘉 · 鬼才</a>
+    <a href="zhugeliang.html">诸葛亮 · 卧龙</a>
+    <a href="simayi.html">司马懿 · 冢虎</a>
+    <a href="zhouyu.html">周瑜 · 美周郎</a>
+    <a href="xunyu.html">荀彧 · 王佐之才</a>
+    <a href="jiaxu.html">贾诩 · 毒士</a>
+    <a href="../index.html">返回谋士名录</a>
+  </div>
+</div>
+
+<footer class="footer">
+  <p>三国谋略志 · Sanguo Strategy Academy</p>
+  <p>深度解析三国谋士的谋略思想与政治智慧</p>
+  <p style="margin-top:12px;font-size:.75rem">© 三策智库 · 课程内容持续更新</p>
+</footer>
+
+</body>
+</html>
